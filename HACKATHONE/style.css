@@ -1,0 +1,145 @@
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.parent{
+    height: 1000vh;
+    background-color: black;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    background-color:#0B0121;
+    height: 40px;
+    padding-top: 30px;
+}
+.list ul{
+    display: flex;
+    list-style-type: none;
+    gap: 30px;
+    color: white;
+    margin-top: -2px;
+}
+
+.btn-1{
+    padding:10px;
+    border-radius:  25px;
+    /* padding-left:20px ;
+    padding-right:20px; */
+}
+.btn-2{
+    padding:10px;
+    border-radius:  25px;
+    background-color: transparent;
+    color: #ECECEC;
+}
+.btns button{
+    /* height: 20px; */
+    margin-top: -20px;
+}
+.logo{
+    margin-top: -3px;
+}
+.new-div{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.btn-3{
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: -910px;
+    margin-left: 570px;
+    background-color: transparent;
+    color:white;
+    font-family: "Montserrat", sans-serif;
+}
+.heading h1{
+    font-family: Montserrat;
+font-weight: 500;
+font-style: Medium;
+font-size: 80px;
+
+line-height: 100%;
+letter-spacing: -3%;
+text-align: center;
+margin-top: -850px;
+margin-left: 180px;
+margin-right: 40px;
+color:#ECECEC;
+font-family: "Montserrat", sans-serif;
+}
+.heading-2 h2{
+    color: #ECECECA6;
+    font-family: "Montserrat", sans-serif;
+    padding-left: 60px;
+    margin-top: -30px;
+    font-family: Montserrat;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+
+line-height: 160%;
+letter-spacing: 0px;
+text-align: center;
+vertical-align: middle;
+
+}
+.btn-4-5{
+    margin-left: 470px;
+    margin-top: 20px;
+}
+.btn-4{
+    padding:10px;
+    border-radius:  25px;
+    
+}
+
+.btn-5{
+    padding:10px;
+    /* border-radius:  25px; */
+    background-color: transparent;
+    /* color: #ECECEC; */
+}
+.last-img{
+height: 1201.810791015625;
+ width: 0px;
+ padding: Top
+ 170px
+ 
+ Right
+ 20px
+ 
+ Bottom
+ 80px
+ 
+ Left
+ 20px
+ 
+ Gap
+ 80px;
+ align-items: center;
+ padding-left: 280px;
+}
+.last-img img{
+    width: 800px;
+}
+.last-head{
+    font-family: "Montserrat", sans-serif;
+    color:#FFFFFFCC;
+    margin-left: 450px;
+    margin-top: -760px;
+}
+.last-line{
+    display: flex;
+    gap: 60px;
+    padding-left: 140px;
+    margin-top: 30px;
+}
